@@ -1,0 +1,145 @@
+.rrrr{
+ font-size: 80px; width: fit-content; background-color: aqua; color: brown;
+}
+
+.nnn{
+    color: blue; background-color: aqua; font-size: 50px;
+}
+
+.yyy{
+    font-size: 60px; background-color: rgb(14, 241, 52); color: brown;
+}
+.aaa{
+    color: crimson; background-color: aqua; font-size: 30px; border: 3px solid darkcyan;
+}
+.oooo{
+    color: aquamarine; background-color: blueviolet; font-size: 60px; border: 2px solid navy; width: fit-content;
+}
+.call{
+    color: red; font-size: 30px; border: 2px solid rgb(44, 11, 230); background-color: aqua;
+}
+.ccccc{
+color: cornflowerblue; background-color: aqua; font-size: 60px; border: 3px solid seagreen; width: fit-content;
+}
+.bbbbb{
+    width: 200px;
+    height: 150px;
+    border: 2px solid yellow;
+}
+.rdrd{
+    width: 300px;
+    height: 250px;
+}
+.bcbc{
+    width: 150px;
+    height: 100px;
+}
+.nbnb{
+    font-size: 30px; color: rgb(238, 15, 15); background-color: rgb(207, 238, 238);
+}
+.mnmn{
+    width: fit-content; color: blueviolet; background-color: aquamarine;
+}
+.mpmp{
+    color: brown;
+}
+.uiui{
+    color: red; background-color: aqua;
+}
+.oioi{
+    color: rgb(238, 29, 64); background-color: aquamarine; font-size: 30px;
+}
+.plpl{
+    color: rgb(245, 22, 33); background-color: aqua; font-size: 100px; width: fit-content;
+}
+.roro{
+    font-size: 150px; color: blueviolet; background-color: aqua; width: fit-content; border: 2px solid olivedrab; border-radius: 10px;
+}
+.polp{
+    color: hotpink; font-size: 80px; background-color: azure;
+}
+.nnbb{
+    color: red; background-color: aqua; width: fit-content; font-size: 90px; border: 2px solid black;
+}
+.olp{
+    color: red; font-size: 60px; width: fit-content; background-color: rgb(38, 224, 69);text-align: center;
+}
+.pool{
+    
+}
+
+.uiop:hover{
+    color: brown;
+    background-color: aqua;
+}
+.poio:hover{
+    color: green;
+    background-color: red;
+    
+}
+.plol:hover{
+    color: brown;
+    background-color: aqua;
+}
+.vcvc{
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 40px;
+}
+.bvbv{
+    padding-top: 10px;
+  padding-bottom: 20px;
+  padding-left: 30px;
+  padding-right: 40px;
+}
+.nbvm:nth-child(even){
+    padding: 50px;
+    text-align: left;
+}
+.plokilj{
+    background-color: lightblue;
+    
+}
+.poilkdsfs{
+    font-family: Arial, Helvetica, sans-serif;
+    border-collapse: collapse;
+    width: 100%;
+    td, th{
+        border: 1px solid rgb(0, 0, 0);
+        padding: 8px;
+    }
+    
+    tr:hover{
+        background-color: rgb(221, 218, 216);
+    }
+    th{
+        padding: 12px;
+        padding-bottom: 12px;
+        text-align: left;
+        background-color: aqua;
+    }
+}
+.kjhumn{
+    background-color: aqua;
+    color: brown;
+    padding: 10px;
+    width: 50%;
+    height: 25%;
+    overflow: scroll;
+    border: 1px solid yellowgreen;
+}
+.LJJAHDGASFD{
+    text-shadow: 2px 2px;
+}
+.juihfdsd{
+  width: 100px;
+  height: 100px;
+  background: red;
+  transition: width 3s;
+  .div:hover{
+    width: 300px;
+  }
+}
+.jkhsjfhj{
+    opacity: 0.5;
+}
